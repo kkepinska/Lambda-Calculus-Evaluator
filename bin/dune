@@ -1,0 +1,5 @@
+(executable
+ (name main)
+ (libraries evaluator_lib)
+ (public_name main)
+ (package evaluator_proj))

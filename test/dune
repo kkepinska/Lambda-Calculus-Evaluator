@@ -1,0 +1,9 @@
+(test
+ (name test_evaluator)
+ (libraries ounit2 evaluator_lib)
+ (package evaluator_proj))
+
+(test
+ (name test_Parser)
+ (libraries ounit2 evaluator_lib)
+ (package evaluator_proj))
